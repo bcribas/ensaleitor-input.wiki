@@ -1,5 +1,7 @@
 # Disciplinas do DAINF
 
+Veja como configurar uma disciplina [[AQUI|Configuração]]
+
 ## Engenharia da Computação
 
 
