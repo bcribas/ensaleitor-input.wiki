@@ -82,16 +82,16 @@ Veja como configurar uma disciplina [[AQUI|Configuração]]
 ## Outros Cursos
 
  - [[CP21NB-1CVB]]
- - [[CP21NB-1CVEB]]
  - [[CP21NB-1CV]]
 ***
  - [[CP21NB-1MCB]]
- - [[CP21NB-1MCEA]]
  - [[CP21NB-1MC]]
 ***
  - [[LP31M-1MN]]
  - [[MM35M-5MN]]
 ***
+ - [[PG21NB-1ELA]]
+ - [[PG21NB-1ELB]]
  - [[PG22NB-2ELA]]
  - [[PG22NB-2ELB]]
 

@@ -1,12 +1,12 @@
 ```
 professor emanoelim
 aulas 4
-agrupamento 2 2 
+agrupamento 2 2
 salas V109
 turnos 5t4 5t5 6t2 6t3
-fullname Computação 1
-periodo 1CVEB
+fullname Programação de Computadores
+periodo 1ELB
 localthreshold 80
-alias  CP21NB-1MCEB PG21NB-1ELB
+alias CP21NB-1MCEB CP21NB-1CVEB
 departamento DAINF
 ```
