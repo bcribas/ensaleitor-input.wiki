@@ -20,11 +20,17 @@ Cada arquivo de disciplina deverá possuir as seguintes configurações:
   * **alias** Outras turmas da disciplina que acontecem no mesmo horário, na mesma sala, com o mesmo professor
   * **departamento** departamento da disciplina
 
+Note que o **localthreshold** é um intervalo. Veja as configurações de
+distância e conjunto de salas:
+  * [[turnos]] - Lista de turnos disponíveis e distância entre eles
+  * [[turnos-semana]] - Dias da semana (para o *interpreteitor-web*)
+  * [[salas]] - Conjunto de salas
+
 Por exemplo, para a disciplina PG21NB-1ELA, deverá ter o arquivo de mesmo nome e o seguinte conteúdo:
 ```
 professor rista
 aulas 4
-agrupamento 2 2 
+agrupamento 2 2
 salas V109
 turnos 2t2 2t3 2t4 2t5 3t2 3t3 5t2 5t3 6m4 6m5
 fullname Programação 1
