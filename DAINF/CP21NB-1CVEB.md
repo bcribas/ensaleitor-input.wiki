@@ -1,3 +1,4 @@
+```
 professor emanoelim
 aulas 4
 agrupamento 2 2 
@@ -8,3 +9,4 @@ periodo 1CVEB
 localthreshold 80
 alias  CP21NB-1MCEB PG21NB-1ELB
 departamento DAINF
+```

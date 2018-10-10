@@ -1,3 +1,4 @@
+```
 professor joaopichetti
 aulas 3
 agrupamento 3 
@@ -8,3 +9,4 @@ periodo 6SI
 localthreshold 80
 alias 
 departamento DAINF
+```

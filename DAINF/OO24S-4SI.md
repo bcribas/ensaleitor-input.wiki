@@ -1,3 +1,4 @@
+```
 professor vinicius
 aulas 4
 agrupamento 2 2 
@@ -8,3 +9,4 @@ periodo 4SI
 localthreshold 80
 alias 
 departamento DAINF
+```

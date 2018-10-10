@@ -1,3 +1,4 @@
+```
 professor mariza
 aulas 6
 agrupamento 3 3 
@@ -8,3 +9,4 @@ periodo 1CPB
 localthreshold 80
 alias 
 departamento DAINF
+```

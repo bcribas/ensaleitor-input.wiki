@@ -1,3 +1,4 @@
+```
 professor rista
 aulas 4
 agrupamento 2 2 
@@ -8,3 +9,4 @@ periodo 1MCEA
 localthreshold 80
 alias  CP21NB-1CVEA PG21NB-1ELA
 departamento DAINF
+```

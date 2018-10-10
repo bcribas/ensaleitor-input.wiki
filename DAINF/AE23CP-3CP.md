@@ -1,3 +1,4 @@
+```
 professor lucienemarin
 aulas 4
 agrupamento 2 2 
@@ -8,3 +9,4 @@ periodo 3CP
 localthreshold 80
 alias 
 departamento DAINF
+```

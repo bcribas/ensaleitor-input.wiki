@@ -1,3 +1,4 @@
+```
 professor rista
 aulas 4
 agrupamento 2 2 
@@ -8,3 +9,4 @@ periodo 9CP
 localthreshold 80
 alias 
 departamento DAINF
+```
