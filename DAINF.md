@@ -32,12 +32,13 @@ Veja como configurar uma disciplina [[AQUI|Configuração]]
 * 8CP
   - [[CG28CP-8CP]]
   - [[DA28CP-8CP]]
-  - [[PA28CP-8CP]]
   - [[SD29CP-8CP]]
   - [[SI27CP-8CP]]
   - [[TC28CP-8CP]]
 * 9CP
   - [[SC28CP-9CP]]
+* Optativas [DAINF]
+  - [[PA28CP-8CP]]
 
 ## Tecnologia em Análise e Desenvolvimento de Software
 
