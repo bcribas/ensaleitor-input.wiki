@@ -13,3 +13,5 @@ Para entender como são as configurações das disciplinas veja [[AQUI|Configura
     * [[Outros Cursos|DAINF#Outros Cursos]]
 
   * [[DAFIS]]
+
+  * [[DAMAT]]
