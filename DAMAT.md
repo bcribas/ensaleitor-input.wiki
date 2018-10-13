@@ -1,4 +1,4 @@
-# Disciplinas do DAADM
+# Disciplinas do DAMAT
 
 Veja como configurar uma disciplina [[AQUI|Configuração]]
 
