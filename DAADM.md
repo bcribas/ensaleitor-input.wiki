@@ -2,27 +2,27 @@
 
 Veja como configurar uma disciplina [[AQUI|Configuração]]
 
-# Engenharia da Computação
+## Engenharia da Computação
   - [[EC29NB-9CP]]
   - [[EE27CP-9CP]]
 
-# Engenharia Elétrica
+## Engenharia Elétrica
   - [[EC27EL-7EL]]
   - [[GP28EL-8EL]]
   - [[OI29EL-9EL]]
 
-# Engenharia Mecânica
+## Engenharia Mecânica
   - [[EC26NB-6MC]]
   - [[GF27NB-7MC]]
   - [[GP28MC-8MC]]
   - [[GP28NB-8MC]]
   - [[EM29MC-9MC]]
 
-# Engenharia Civil
+## Engenharia Civil
   - [[GF24NB-4CV]]
   - [[GP29NB-9CV]]
 
-# Outros Cursos
+## Outros Cursos
   - [[EC25G-3G]]
   - [[IA27G-7G]]
 ***
