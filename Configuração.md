@@ -39,3 +39,15 @@ localthreshold 20
 alias  CP21NB-1CVEA CP21NB-1MCEA
 departamento DAINF
 ```
+
+# Criando Novas disciplinas
+
+Para criar novas disciplinas, basta que você crie um novo arquivo seguindo as orientações descritas acima!
+
+# Removendo Disciplinas
+
+Para remover as disciplinas você pode fazer de 2 maneiras:
+ 1) Remover o arquivo da disciplina, basta abrir o arquivo de configuração, clicar em 'Edit Page' e depois em 'Delete Page', assim as informações serão apagadas.
+ 2) Na configuração da disciplina, troque a variável 'departamento' para o nome 'desabilitado'
+
+Em ambos os casos lembre-se de atualizar a página do departamento removendo a disciplina.
