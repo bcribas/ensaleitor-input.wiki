@@ -2,7 +2,7 @@
 
 Veja como configurar uma disciplina [[AQUI|Configuração]]
 
-# Engenharia da Computação
+## Engenharia da Computação
   - [[CD22NB-2CP]]
   - [[CD21NB-1CP]]
   - [[CD23NB-3CP]]
@@ -12,7 +12,7 @@ Veja como configurar uma disciplina [[AQUI|Configuração]]
   - [[PE22NB-2CP]]
   - [[VC23NB-3CP]]
 
-# Engenharia Elétrica
+## Engenharia Elétrica
   - [[CD21NB-1EL]]
   - [[GA21NB-1EL]]
 
@@ -25,7 +25,7 @@ Veja como configurar uma disciplina [[AQUI|Configuração]]
 
   - [[CN24NB-4EL]]
 
-# Engenharia Mecânica
+## Engenharia Mecânica
   - [[CD21NB-1MC]]
   - [[GA21NB-1MC]]
 
@@ -38,7 +38,7 @@ Veja como configurar uma disciplina [[AQUI|Configuração]]
   - [[CN24NB-4MC]]
   - [[MM24NB-4MC]]
 
-# Engenharia Civil
+## Engenharia Civil
   - [[CD21NB-1CV]]
   - [[GA21NB-1CV]]
 
@@ -50,7 +50,7 @@ Veja como configurar uma disciplina [[AQUI|Configuração]]
 
   - [[CN24NB-4CV]]
 
-# Outros Cursos
+## Outros Cursos
   - [[AL22G-2G]]
   - [[AL32QB-2QB]]
   - [[CA31M-1MN]]
