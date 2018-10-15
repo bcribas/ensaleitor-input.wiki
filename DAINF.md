@@ -89,7 +89,6 @@ Veja como configurar uma disciplina [[AQUI|Configuração]]
  - [[CP21NB-1MC]]
 ***
  - [[LP31M-1MN]]
- - [[MM35M-5MN]]
 ***
  - [[PG21NB-1ELA]]
  - [[PG21NB-1ELB]]
