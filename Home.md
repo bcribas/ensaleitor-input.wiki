@@ -5,26 +5,17 @@ Para entender como são as configurações das disciplinas veja [[AQUI|Configura
 
 # Departamentos
 
-  * [[DAADM]]
-
-  * [[DAAGR]]
-
-  * [[DACOC]]
-
-  * [[DAELE]]
-
-  * [[DAFIS]]
-
-  * [[DAGRO]]
-
-  * [[DAHUM]]
-
-  * [[DAINF]]
-
-  * [[DALET]]
-
-  * [[DAMAT]]
-
-  * [[DAMEC]]
-
-  * [[DAQUI]]
+| Departamento | Cursos Envolvidos |
+| --- | --- |
+| [[DAADM]] | |
+| [[DAAGR]] | |
+| [[DACOC]] | CV |
+| [[DAELE]] | ELET; MN; ECOMP |
+| [[DAFIS]] | |
+| [[DAGRO]] | |
+| [[DAHUM]] | |
+| [[DAINF]] | ECOMP; TADS; ELET; CV; MC; MN |
+| [[DALET]] | LETRAS |
+| [[DAMAT]] | |
+| [[DAMEC]] | MC |
+| [[DAQUI]] | QB |
