@@ -1,12 +1,12 @@
 ```
 professor vanderlei
 aulas 4
-agrupamento 2 2 
+agrupamento 2 2
 salas M004
 turnos 3n1 3n2 6n1 6n2
-fullname 
+fullname
 periodo 4CP
 localthreshold 80
-alias 
+alias
 departamento DAMAT
 ```
