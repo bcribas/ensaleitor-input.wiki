@@ -7,6 +7,8 @@ Para entender como são as configurações das disciplinas veja [[AQUI|Configura
 
   * [[DAADM]]
 
+  * [[DAELE]]
+
   * [[DAINF]]
     * [[Engenharia da Computação|DAINF#Engenharia da Computação]]
     * [[Tecnologia em Análise e Desenvolvimento de Software|DAINF#Tecnologia em Análise e Desenvolvimento de Software]]
