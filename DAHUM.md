@@ -1,0 +1,51 @@
+# Disciplinas do DAHUM
+
+Veja como configurar uma disciplina [[AQUI|Configuração]]
+
+## ??
+  - [[MS22HM-HUMA1]]
+  - [[HL22HM-HUMA10]]
+  - [[HT22HM-HUMA11]]
+  - [[PS22HM-HUMA12]]
+  - [[PS22HM-HUMA2]]
+  - [[HT22HM-HUMA4]]
+  - [[MS22HM-HUMA5]]
+  - [[MS22HM-HUMA6]]
+  - [[QV22HM-HUMA7]]
+  - [[QV22HM-HUMA8]]
+  - [[PS22HM-HUMA9]]
+
+## Letras
+  - [[DG52LT-1LN]]
+  - [[HE51LT-1LN]]
+  - [[MP51LT-1LN]]
+  - [[DG52LT-1LN]]
+  - [[HE51LT-1LN]]
+  - [[MP51LT-1LN]]
+  - [[DG52LT-1LN]]
+  - [[HE51LT-1LN]]
+  - [[MP51LT-1LN]]
+
+## Outros Cursos
+
+  - [[FS31QB-1QB]]
+  - [[MP22NB-2CP]]
+  - [[MP22NB-2EL]]
+  - [[FI53LT-2LN]]
+  - [[HE52LT-2LN]]
+  - [[FI53LT-2LN]]
+  - [[HE52LT-2LN]]
+  - [[MP22NB-2MC]]
+  - [[HE22M-2ZZ]]
+  - [[PE22M-2ZZ]]
+  - [[HE22M-2ZZ]]
+  - [[PE22M-2ZZ]]
+  - [[MP23NB-3CV]]
+  - [[FC23G-3G]]
+  - [[PE52LT-3LN]]
+  - [[MT33QB-3QB]]
+  - [[SR24G-4G]]
+  - [[MP24S-4SI]]
+  - [[SO35QB-5QB]]
+  - [[MA37QB-7QB]]
+  - [[MP21G-1G]]
