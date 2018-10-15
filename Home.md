@@ -15,3 +15,5 @@ Para entender como são as configurações das disciplinas veja [[AQUI|Configura
   * [[DAFIS]]
 
   * [[DAMAT]]
+
+  * [[DAMEC]]
