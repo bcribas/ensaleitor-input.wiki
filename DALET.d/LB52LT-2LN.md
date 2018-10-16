@@ -1,9 +1,9 @@
 ```
 professor mirelia
-aulas 4
-agrupamento 4
+aulas 2
+agrupamento 2
 salas M105
-turnos 2n4 2n4 2n5 2n5
+turnos 2n4 2n5
 fullname Libras 2
 periodo 2LN
 localthreshold 80
