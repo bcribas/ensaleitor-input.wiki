@@ -8,5 +8,5 @@ fullname Ensaio E Manutenção De Máquinas Elétricas
 periodo 5MN
 localthreshold 80
 alias
-departamento DAINF
+departamento DAELE
 ```
