@@ -1,5 +1,5 @@
 ```
-professor lucienemarin
+professor mariza
 aulas 4
 agrupamento 2 2
 salas V108
