@@ -1,5 +1,5 @@
 ```
-professor emanoelim
+professor S40=emanoelim
 aulas 4
 agrupamento 2 2
 salas V108

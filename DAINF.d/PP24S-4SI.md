@@ -1,5 +1,5 @@
 ```
-professor joaopichetti
+professor S40=joaopichetti
 aulas 2
 agrupamento 2
 salas V008

@@ -1,5 +1,5 @@
 ```
-professor carloscorreia
+professor S40=carloscorreia
 aulas 4
 agrupamento 2 2
 salas V109
