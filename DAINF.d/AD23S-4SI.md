@@ -1,5 +1,5 @@
 ```
-professor favarim
+professor S40=novo1
 aulas 5
 agrupamento 2 3
 salas V008

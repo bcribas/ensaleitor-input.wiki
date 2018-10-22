@@ -1,5 +1,5 @@
 ```
-professor S40=joaopichetti
+professor S40=novo2
 aulas 3
 agrupamento 3
 salas V105
