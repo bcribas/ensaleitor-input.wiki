@@ -1,5 +1,5 @@
 ```
-professor S40=carloscorreia
+professor lcfb
 aulas 4
 agrupamento 2 2
 salas V109
