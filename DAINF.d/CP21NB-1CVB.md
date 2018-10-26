@@ -3,7 +3,7 @@ professor S40=carloscorreia
 aulas 4
 agrupamento 2 2
 salas V109
-turnos 3m4 3m5 5m2 5m3
+turnos 4m2 4m3 5m4 5m5
 fullname
 periodo 1CV
 localthreshold 80
