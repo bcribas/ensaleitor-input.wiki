@@ -2,8 +2,8 @@
 professor brunoribas
 aulas 4
 agrupamento 2 2
-salas M007
-turnos 5t1 5t2 5t3 6t1 6t2 6t3
+salas V107
+turnos 5n1 5n2 5n3 5n4 6tn 6n2 6n3 6n4
 fullname Algorítmos E Estruturas De Dados 1 - prática
 periodo 2CP
 localthreshold 80
