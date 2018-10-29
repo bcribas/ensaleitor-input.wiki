@@ -8,5 +8,5 @@ fullname Fundamentos De Programação
 periodo 1CPB
 localthreshold 80
 alias
-departamento DAINF-servico
+departamento DAINF
 ```
