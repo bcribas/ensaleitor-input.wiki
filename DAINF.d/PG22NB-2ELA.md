@@ -8,5 +8,5 @@ fullname
 periodo 2ELA
 localthreshold 80
 alias
-departamento DAINF
+departamento DAINF-servico
 ```

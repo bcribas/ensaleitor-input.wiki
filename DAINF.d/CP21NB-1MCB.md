@@ -8,5 +8,5 @@ fullname Programação 1
 periodo 1MC
 localthreshold 80
 alias
-departamento DAINF
+departamento DAINF-servico
 ```

@@ -8,5 +8,5 @@ fullname Programação B
 periodo 2ELB
 localthreshold 80
 alias
-departamento DAINF
+departamento DAINF-servico
 ```

@@ -8,5 +8,5 @@ fullname Programação de Computadores 1
 periodo 1ELA
 localthreshold 80
 alias CP21NB-1CVEA CP21NB-1MCEA
-departamento DAINF
+departamento DAINF-servico
 ```

@@ -8,5 +8,5 @@ fullname Programação de Computadores
 periodo 1ELB
 localthreshold 80
 alias CP21NB-1MCEB CP21NB-1CVEB
-departamento DAINF
+departamento DAINF-servico
 ```

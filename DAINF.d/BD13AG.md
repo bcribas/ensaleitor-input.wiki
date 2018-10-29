@@ -8,5 +8,5 @@ fullname Banco De Dados
 periodo 3agrimensura
 localthreshold 80
 alias 231GA 231GB
-departamento DAINF
+departamento DAINF-servico
 ```

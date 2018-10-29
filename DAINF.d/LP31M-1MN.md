@@ -8,5 +8,5 @@ fullname Lógica De Programação
 periodo 1MN
 localthreshold 80
 alias
-departamento DAINF
+departamento DAINF-servico
 ```

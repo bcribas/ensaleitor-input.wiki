@@ -8,5 +8,5 @@ fullname
 periodo 1CV
 localthreshold 80
 alias
-departamento DAINF
+departamento DAINF-servico
 ```
