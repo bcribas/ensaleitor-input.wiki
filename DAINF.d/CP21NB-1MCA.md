@@ -5,7 +5,7 @@ agrupamento 2 2
 salas V109
 turnos 3m4 3m5 5m2 5m3
 fullname
-periodo 1MC
+periodo 1MCA
 localthreshold 80
 alias
 departamento DAINF-servico
