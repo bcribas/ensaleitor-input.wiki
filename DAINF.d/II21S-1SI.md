@@ -1,5 +1,5 @@
 ```
-professor S40=alinebampi
+professor S20=angelicazordan
 aulas 4
 agrupamento 2 2
 salas V109
